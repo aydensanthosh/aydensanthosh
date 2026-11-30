@@ -1,39 +1,103 @@
-## Selected work
+<!-- ===================== HEADER ===================== -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6f42c1&height=220&section=header&text=Ayden%20Santhosh&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20AI%2FML%20Enthusiast&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=640&lines=Building+scalable+backends+%E2%9A%99%EF%B8%8F;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Currently+crafting+AURA+%E2%9C%A8;Open+to+collaborate+%26+learn+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</div>
+<div>
+
+## 👨‍💻 About Me
+```python
+class Ayden:
+    name     = "Ayden Santhosh"
+    location = "India 🇮🇳"
+    role     = ["Backend Developer", "AI/ML Enthusiast"]
+    working_on = "AURA"
+    stack    = ["Python", "Django", "Node.js", "Express", "PostgreSQL", "MongoDB", "React"]
+    learning = ["Machine Learning", "System Design", "Cloud & DevOps"]
+    motto    = "Ship it, measure it, make it better."
+```
+</a>
+</div align='left'>
+
+- 🌱 Diving deeper into AI/ML and scalable backend architecture
+- 💬 Ask me about **Node.js, REST APIs, databases, and ML basics**
+- 🤝 Open to collaborating on backend and AI-driven projects
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aydensanthosh"><img src="https://www.gitskins.com/api/section/hero?username=aydensanthosh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225053437%3Fu%3Dff89922369d79a725a2732fe7a9e3133f064816f%26v%3D4" alt="aydensanthosh hero visual" /></a>
-</p>
+**Languages**
 
-<p><b>Freelance developer or consultant</b></p>
+<img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,html,css&theme=dark" alt="languages" />
+
+**Backend & Frameworks**
+
+<img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,express,react&theme=dark" alt="frameworks" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="databases" />
+
+**Data Science & ML**
+
+<img src="https://skillicons.dev/icons?i=sklearn,pytorch&theme=dark" alt="data science" />
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode&theme=dark" alt="tools" />
 
 </div>
 
-## The idea behind the work
+---
 
-> Trying to learn from everything, but life teaches its own lessons.
+## 📊 GitHub Analytics
 
-- 👥 **5** followers · **8** following
+<div align="center">
 
-*Small, useful work over vague claims.*
+<!-- Total repos, stars earned, commits, PRs, issues, contributions -->
 
-## Case studies
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aydensanthosh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<br/>
+<!-- Streak -->
+<img src="https://streak-stats.demolab.com?user=aydensanthosh&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
 
-<table>
-<tr><td width="32%"><b><a href="https://github.com/aydensanthosh/AURA">AURA</a></b></td><td>AURA is a All in One Unified Routine Assistant. Which can help organize all aspects of your life like, Keep track of Tasks, Follow Habits and maintain a streaks, Create and Edit Notes, Manage Finance, Log in your Workouts.<br/><sub>JavaScript · 0 stars</sub></td></tr>
-</table>
+</div>
 
-## Creative toolkit
+---
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## 📈 Contribution Activity Graph
 
-## Make something memorable
+<div align="center">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=aydensanthosh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F225053437%3Fu%3Dff89922369d79a725a2732fe7a9e3133f064816f%26v%3D4" alt="aydensanthosh social visual" />
-</p>
+</div>
 
-<a href="https://github.com/aydensanthosh">GitHub</a>
+### 🐍 Contribution Snake
 
-<p align="center"><sub>Ayden Santhosh · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aydensanthosh">GitSkins</a></sub></p>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aydensanthosh/aydensanthosh/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aydensanthosh/aydensanthosh/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/aydensanthosh/aydensanthosh/output/github-snake.svg" />
+</picture>
+
+</div>
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://linkedin.com/in/aydensanthosh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/aydensanthosh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:aydensanthosh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6f42c1,100:0e75b6&height=120&section=footer" width="100%" alt="footer" />
+</div>
